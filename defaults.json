@@ -1,0 +1,51 @@
+{
+  "brand": "SEVEN CHEATS",
+  "tagline": "A Seven é seu próximo lance.",
+  "description": "Explore o catálogo, monte seu carrinho e fale direto com a equipe pelo Discord. Sem cadastro, sem complicação.",
+  "announcement": "NATAL NA SEVEN",
+  "announcementText": "Use SEVENATAL e aproveite 10% de desconto.",
+  "coupon": "SEVENATAL",
+  "discount": "10%",
+  "couponActive": true,
+  "discord": "https://discord.gg/F3477ZbGkE",
+  "logo": "/assets/avatar.webp",
+  "accent": "#932dff",
+  "particles": true,
+  "catalogTitle": "Escolha seu próximo lance",
+  "catalogDescription": "Selecione os itens e finalize o atendimento no Discord.",
+  "footer": "Seven Cheats • Comunidade FiveM",
+  "banners": [
+    {
+      "title": "Natal na Seven",
+      "image": "/assets/natal.webp",
+      "link": "https://discord.gg/F3477ZbGkE",
+      "button": "Entrar no Discord"
+    },
+    {
+      "title": "Cupom de Natal",
+      "image": "/assets/cupom.webp",
+      "link": "https://discord.gg/F3477ZbGkE",
+      "button": "Ver promoção"
+    }
+  ],
+  "products": [],
+  "faq": [
+    {
+      "question": "Como finalizar meu carrinho?",
+      "answer": "Adicione os itens, confira o resumo e clique em Finalizar no Discord. Envie o resumo à equipe no canal de atendimento."
+    },
+    {
+      "question": "Preciso criar uma conta?",
+      "answer": "Não. O site não exige login nem cadastro de visitantes."
+    },
+    {
+      "question": "Como uso o cupom de Natal?",
+      "answer": "Digite SEVENATAL no carrinho. O desconto vale somente para os planos elegíveis indicados na oferta; planos de menor duração não recebem desconto."
+    },
+    {
+      "question": "O pagamento é feito neste site?",
+      "answer": "Não. O site é uma vitrine. O atendimento e a confirmação do pedido são feitos exclusivamente no Discord."
+    }
+  ],
+  "couponMinPlan": "7"
+}
